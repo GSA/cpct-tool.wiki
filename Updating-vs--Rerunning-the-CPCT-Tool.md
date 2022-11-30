@@ -1,4 +1,4 @@
-The difference between `Updating` and `Rerunning` the *CPCT Tool* is as follows: 
+#### The difference between `Updating` and `Rerunning` the *CPCT Tool* is as follows 
 
 - **Updating:** Requires you to return to the **CPCT Tool's** [repo](https://github.com/GSA/cpct-tool/releases) to download a new version of the files. We send out a notice to update when updating is needed.  
 
