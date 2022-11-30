@@ -8,6 +8,6 @@ The Certificate Profile Conformance Tool (CPCT) is an application that supports 
 
 CPCT use can enhance detection of certificate profile issues during FPKI development and maintenance phases.
 
-## Additional Documentation:
+## Additional Documentation
 **GSA CPCT Tool:** [Step-by-step Instructions](https://playbooks.idmanagement.gov/fpki/tools/cpct/#step-by-step-instructions) 
 
