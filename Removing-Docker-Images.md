@@ -17,4 +17,4 @@
     
 > **Info:** *This will remove the `Docker Image` for the **CPCT Tool** from your hard drive*
  
-After removing an *Docker Image*, you can rerun the `start.exe` program if resintalling. 
+After removing an *Docker Image*, you can rerun the `start.exe` program if reinstalling. 
