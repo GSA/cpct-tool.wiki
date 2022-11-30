@@ -1,6 +1,6 @@
 *Docker Desktop* is required to run the *CPCT Tool*, make sure *Docker* is installed before starting the install process.
 
-#### How to install the **CPCT Tool**:
+#### How to install the **CPCT Tool**
 
 > **Note:** Additional help may be needed if your organization required `Help Desk` support to install new software. Click [here](https://playbooks.idmanagement.gov/fpki/tools/cpct/) for more information.  
 
