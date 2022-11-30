@@ -7,4 +7,4 @@ If you have been **directed** to `rerun` the *CPCT Tool's* `start.exe`, there ar
 4. Following instructions as you did before when you first installed the original *Docker Image* of the *CPCT Tool*.
 > **Memo:** Make sure *Docker Desktop* is `running` before starting the install process.
 
-Rerunning the `start.exe` allows *Docker Desktop* to download and install any updated files or requirements needed by the **CPCT Tool** to run safe and secure.****
+Rerunning the `start.exe` allows *Docker Desktop* to download and install any updated files or requirements needed by the **CPCT Tool** to run safe and secure.
