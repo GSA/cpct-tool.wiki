@@ -1,4 +1,4 @@
-#### To remove a running instance of a `Docker Image` from `Docker Desktop`: 
+#### To remove a running instance of a `Docker Image` from `Docker Desktop` 
 
     1. Go to `Containers` in *Docker Desktop*
     2. Click `Stop` next to the running instances of the **CPCT Tool** (If running)... wait for it to stop. 
@@ -7,7 +7,7 @@
 
 > **Info:** *This only deletes the running instance, not the Docker Image itself, see below.*
 
-#### To delete the `Docker Image` file from your hard drive:
+#### To delete the `Docker Image` file from your hard drive
 
     1. Go to `Images` in *Docker Desktop*
     2. Mouseover the image file listed you wish to delete
