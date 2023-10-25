@@ -1,13 +1,19 @@
-## Latest Release: [CPCT Tool v1.00](https://github.com/GSA/cpct-tool/releases)
+## Latest Release: CPCT Tool v2.0.0
 
-The Certificate Profile Conformance Tool (CPCT) is an application that supports FPKI annual reviews and compliance by analyzing public X.509 certificates for conformance to a specified FPKI profile:
+The Certificate Profiles used by the CPCT Tool have updated to Common SSP (v2.5) and FBCA (v3.2), users are required to update any local copies of the CPCT Tool they have previously installed to the latest release of the CPCT Tool (CPCT). First, by removing the old version, then downloading and installing the latest release version, see the latest release link below.
 
-- Common Policy SSP Program
-- FPKI/Federal Bridge
-- PIV-Interoperable (PIV-I)
+- [CPCT Tool latest release](https://github.com/GSA/cpct-tool/releases)
 
-CPCT use can enhance detection of certificate profile issues during FPKI development and maintenance phases.
+New Certificate Profile updates include:
 
-## Additional Documentation
-**GSA CPCT Tool:** [Step-by-step Instructions](https://playbooks.idmanagement.gov/fpki/tools/cpct/#step-by-step-instructions) 
+- (NEW) Common SSP (v2.5) Profiles
+- (NEW) FBCA (v3.2) Profiles
+- (NEW) Merging of the PIV-I Profiles into the FBCA (v3.2) Profiles.
+- PIV-I Profiles v1.2 and v1.3 remain unchanged for legacy and backwards compatibility.
+
+> CPCT use can enhance detection of certificate profile issues during FPKI development and maintenance phases.
+
+## Installation and Removal Instructions
+- [Installing the CPCT Tool](https://github.com/GSA/cpct-tool/wiki/Installing-the-CPCT-Tool)
+- [Removing CPCT Docker Image](https://github.com/GSA/cpct-tool/wiki/Removing-Docker-Images)
 
