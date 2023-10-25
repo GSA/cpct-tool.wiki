@@ -13,7 +13,7 @@ New Certificate Profile updates include:
 
 > CPCT use can enhance detection of certificate profile issues during FPKI development and maintenance phases.
 
-## Installation and Removal Instructions
-- [Installing the CPCT Tool](https://github.com/GSA/cpct-tool/wiki/Installing-the-CPCT-Tool)
-- [Removing CPCT Docker Image](https://github.com/GSA/cpct-tool/wiki/Removing-Docker-Images)
+## Removal and Installation Instructions
+1. [Remove the current Docker image](https://github.com/GSA/cpct-tool/wiki/Removing-Docker-Images)
+2. [Installing the CPCT Tool](https://github.com/GSA/cpct-tool/wiki/Installing-the-CPCT-Tool)
 
