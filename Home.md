@@ -11,6 +11,14 @@ New Certificate Profile updates include:
 - (NEW) Merging of the PIV-I Profiles into the FBCA (v3.2) Profiles.
 - PIV-I Profiles v1.2 and v1.3 remain unchanged for legacy and backwards compatibility.
 
+**Updates:**
+- Updated start.exe to v2.0.1 (no code changes)
+- Security update: Django from 3.2.23 to 3.2.24
+- Version Bump: Django from 3.2.24 to 3.2.25
+- Version Bump: gunicorn from 20.1.0 to 22.0.0
+- Mac and Linux installer: mac-linux.sh (provided but unsupported)
+- Updated README.md for Mac and Linux
+
 > CPCT use can enhance detection of certificate profile issues during FPKI development and maintenance phases.
 
 ## Removal and Installation Instructions
