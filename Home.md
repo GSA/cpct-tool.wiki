@@ -1,4 +1,4 @@
-## Latest Release: CPCT Tool v2.0.0
+## Latest Release: CPCT Tool v2.0.1
 
 The Certificate Profiles used by the CPCT Tool have updated to Common SSP (v2.5) and FBCA (v3.2), users are required to update any local copies of the CPCT Tool they have previously installed to the latest release of the CPCT Tool (CPCT). First, by removing the old version, then downloading and installing the latest release version, see the latest release link below.
 
