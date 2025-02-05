@@ -21,6 +21,13 @@ New Certificate Profile updates include:
 
 > CPCT use can enhance detection of certificate profile issues during FPKI development and maintenance phases.
 
+**Mac and Linux**
+- Try running the `mac-linux.sh` in the main directory
+- Make sure Docker is running
+- Remove or simply stop the previous running version of the CPCT Tool in Docker before running the `mac-linux.sh`script.
+- You may have to run the `chmod +x` command on the script to run it.
+> Note: the `mac-linux.sh` script is provided as a convenience and is unsupported.  
+
 ## Removal and Installation Instructions
 1. [Updating the CPCT Tool](https://github.com/GSA/cpct-tool/wiki/Updating-the-CPCT-Tool)
 2. [Remove the current Docker image](https://github.com/GSA/cpct-tool/wiki/Removing-Docker-Images)
