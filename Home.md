@@ -26,7 +26,7 @@ New Certificate Profile updates include:
 - Make sure Docker is running
 - Remove or simply stop the previous running version of the CPCT Tool in Docker before running the `mac-linux.sh`script.
 - You may have to run the `chmod +x` command on the script to run it.
-> Note: the `mac-linux.sh` script is provided as a convenience and is unsupported.  
+> Note: the `mac-linux.sh` script is provided as a convenience and is unsupported. See the `Mac and Linux` section of the [README.md](https://github.com/GSA/cpct-tool/blob/main/README.md) file. 
 
 ## Removal and Installation Instructions
 1. [Updating the CPCT Tool](https://github.com/GSA/cpct-tool/wiki/Updating-the-CPCT-Tool)
